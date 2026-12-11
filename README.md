@@ -1,7 +1,6 @@
 ## Hi, I'm Veikka 👋
 
-I'm a Master's student in Computer Science at the University of Eastern Finland in Kuopio. I work
-at the intersection of **generative AI and game development**: my Master's thesis studies methods
+I'm a Master's student in Computer Science at the University of Eastern Finland in Kuopio. I'm fascinated by the combination of **generative AI and games**: my Master's thesis studies methods
 for AI-generated human motion animation and how they can be used in games.
 
 - 🔬 **Research interests:** motion generation with generative AI, game theory and AI, AI optimization of traffic and logistics
@@ -11,7 +10,7 @@ for AI-generated human motion animation and how they can be used in games.
 ## 🛠️ Skills
 
 - **Languages:** Python, Java, C#, JavaScript, SQL
-- **AI / ML:** PyTorch, reinforcement learning (DQN), Gymnasium, computer vision, pattern recognition
+- **AI / ML:** PyTorch, reinforcement learning (DQN), computer vision, pattern recognition
 - **Backend and web:** Node.js, Express, Prisma, MySQL, React, REST APIs
 - **Games and robotics:** Unity, ROS2, Arduino
 - **Tools and practices:** Docker, Git, automated testing (Vitest, TDD), requirements specification
